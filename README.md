@@ -1,8 +1,8 @@
 # AI and developer podcasts to sponsor in 2027
 
-224 developer podcasts and tech podcasts, current as of November 2026, for anyone planning a sponsorship in 2027. For buyers searching for best tech podcasts or developer podcasts, the topic pages cover programming, web development, infrastructure and other subjects, with separate sections for AI news and AI engineering. Open a topic page, or the list of shows that publish a public audience figure. BuySellAds runs sponsorships with developer podcasts, creators and newsletters, and you can see placements and audience details on [BuySellAds Discover](https://www.buysellads.com/discover?utm_source=github&utm_medium=referral&utm_campaign=awesome-podcasts).
+223 developer podcasts and tech podcasts, current as of December 2026, for anyone planning a sponsorship in 2027. For buyers searching for best tech podcasts or developer podcasts, the topic pages cover programming, web development, infrastructure and other subjects, with separate sections for AI news and AI engineering. Open a topic page, or the list of shows that publish a public audience figure. BuySellAds runs sponsorships with developer podcasts, creators and newsletters, and you can see placements and audience details on [BuySellAds Discover](https://www.buysellads.com/discover?utm_source=github&utm_medium=referral&utm_campaign=awesome-podcasts).
 
-Every podcast here published an episode in the 90 days before November 26, 2026. The date and where we found it, usually the show's RSS feed, are in [data/podcasts.csv](data/podcasts.csv). Where a show states a public audience figure, we list it as the show writes it, with the period or scope (for example per month, per episode, a network total or an all-time total) and a link to the source, read in November 2026. If the show gives no period, we say so. We don't estimate, and we don't rank shows by these numbers, because publishers count differently.
+Every podcast here published an episode in the 90 days before December 1, 2026. The date and where we found it, usually the show's RSS feed, are in [data/podcasts.csv](data/podcasts.csv). Where a show states a public audience figure, we list it as the show writes it, with the period or scope (for example per month, per episode, a network total or an all-time total) and a link to the source, read in November 2026 and rechecked on December 1, 2026. If the show gives no period, we say so. We don't estimate, and we don't rank shows by these numbers, because publishers count differently.
 
 BuySellAds keeps this list, and we sell sponsorships in some of these podcasts. If the name links to a BuySellAds Discover page, that's one we sell. Every other name links to the show's own site, or to its Apple Podcasts page where the show's site has expired (the CSV notes which), and we don't sell it.
 
@@ -22,7 +22,7 @@ BuySellAds keeps this list, and we sell sponsorships in some of these podcasts. 
 | AI engineering and machine learning | 15 | [AI engineering podcasts](lists/ai-engineering-podcasts.md) |
 | General programming | 24 | [Programming podcasts](lists/programming-podcasts.md) |
 | Web and front end | 15 | [Web development podcasts](lists/web-podcasts.md) |
-| Languages and backend | 24 | [Backend podcasts](lists/backend-podcasts.md) |
+| Languages and backend | 23 | [Backend podcasts](lists/backend-podcasts.md) |
 | Mobile | 7 | [Mobile development podcasts](lists/mobile-podcasts.md) |
 | DevOps and cloud | 22 | [DevOps podcasts](lists/devops-podcasts.md) |
 | Linux and open source | 9 | [Open source podcasts](lists/open-source-podcasts.md) |

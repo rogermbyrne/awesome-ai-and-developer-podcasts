@@ -1,6 +1,6 @@
 # Backend podcasts to sponsor
 
-24 podcasts on Python, Go, Ruby, Rust, PHP, Java, .NET and other languages and frameworks. Listed A to Z. More developer sponsorship options are on the [developer audiences page on BuySellAds Discover](https://www.buysellads.com/discover/audiences/developers?utm_source=github&utm_medium=referral&utm_campaign=awesome-podcasts).
+23 podcasts on Python, Go, Ruby, Rust, PHP, Java, .NET and other languages and frameworks. Listed A to Z. More developer sponsorship options are on the [developer audiences page on BuySellAds Discover](https://www.buysellads.com/discover/audiences/developers?utm_source=github&utm_medium=referral&utm_campaign=awesome-podcasts).
 
 3 of them state a public audience figure.
 
@@ -16,13 +16,12 @@
 | [Maintainable](https://maintainable.fm) | Robby Russell talks with developers about keeping software projects healthy. | Not stated | Every two weeks | [Site](https://maintainable.fm) · [Sponsor info](https://maintainable.fm/sponsorships/) |
 | [On Rails](https://rubyonrails.org/) | Rails developers share technical problems and fixes, from the Rails Foundation. | Not stated | Roughly monthly | [Site](https://rubyonrails.org/) |
 | [php[podcast]](https://phparch.com/podcast) | PHP tutorials, interviews and community talk from PHP Architect. | Not stated | Twice a week | [Site](https://phparch.com/podcast) · [Sponsor info](https://phparch.com/partnership/ala-cart) |
-| [Python Bytes](https://pythonbytes.fm/) | Short Python news with Michael Kennedy and Calvin Hendryx-Parker. | [16,500 downloads per episode in the first 30 days](https://pythonbytes.fm/sponsor); [16M+ total downloads](https://pythonbytes.fm/sponsor) | Weekly | [Site](https://pythonbytes.fm/) · [Sponsor info](https://pythonbytes.fm/sponsor) |
+| [Python Bytes](https://pythonbytes.fm/) | Short Python news with Michael Kennedy and Calvin Hendryx-Parker. | [17,500 downloads per episode in the first 30 days](https://pythonbytes.fm/sponsor); [16M+ total downloads](https://pythonbytes.fm/sponsor) | Weekly | [Site](https://pythonbytes.fm/) · [Sponsor info](https://pythonbytes.fm/sponsor) |
 | [Remote Ruby](https://www.remoteruby.com) | Rubyists talk about Ruby and web development. | Not stated | Weekly | [Site](https://www.remoteruby.com) |
 | [Rustacean Station](https://rustacean-station.org) | Community podcast about the Rust language. | Not stated | Irregular | [Site](https://rustacean-station.org) |
 | [Software Unscripted](https://podcasts.apple.com/us/podcast/software-unscripted/id1602572955) | Richard Feldman and guests talk casually about code. | Not stated | Irregular | [Site](https://podcasts.apple.com/us/podcast/software-unscripted/id1602572955) |
 | [Spring Office Hours](https://springofficehours.io) | Dan Vega and DaShaun Carter on what is new in Spring. | Not stated | Weekly | [Site](https://springofficehours.io) |
-| [Talk Python To Me](https://talkpython.fm/) | Interviews for Python developers, data scientists and AI builders. | [47,700 downloads per episode in the first 30 days](https://talkpython.fm/sponsor); [48M+ total downloads](https://talkpython.fm/sponsor) | Weekly | [Site](https://talkpython.fm/) · [Sponsor info](https://talkpython.fm/sponsor) |
-| [Talking Kotlin](https://talkingkotlin.com) | Podcast on Kotlin and related technologies, from JetBrains. | Not stated | Irregular | [Site](https://talkingkotlin.com) |
+| [Talk Python To Me](https://talkpython.fm/) | Interviews for Python developers, data scientists and AI builders. | [41,100 downloads per episode in the first 30 days](https://talkpython.fm/sponsor); [48M+ total downloads](https://talkpython.fm/sponsor) | Weekly | [Site](https://talkpython.fm/) · [Sponsor info](https://talkpython.fm/sponsor) |
 | [The Bike Shed](https://bikeshed.thoughtbot.com) | Thoughtbot developers discuss development experiences and challenges. | Not stated | Every two weeks | [Site](https://bikeshed.thoughtbot.com) · [Sponsor info](https://thoughtbot.com/advertise) |
 | [The Haskell Interlude](https://haskell.foundation/podcast/) | Haskell Foundation hosts interview people in the Haskell community. | Not stated | Roughly monthly | [Site](https://haskell.foundation/podcast/) |
 | [The Laravel Podcast](https://laravelpodcast.com) | Laravel and PHP development news and discussion. | Not stated | Every two weeks | [Site](https://laravelpodcast.com) · [Sponsor info](https://sponsor.mattstauffer.com/laravel-podcast) |

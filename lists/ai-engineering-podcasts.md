@@ -6,7 +6,7 @@ None of them state a public audience figure.
 
 | Name | What it covers | Public audience figure | Frequency | Link |
 | --- | --- | --- | --- | --- |
-| [Agentic Conversations (MLOps Community)](https://mlops.community) | Technical conversations on AI agents from the MLOps Community. | Not stated | Twice a week | [Site](https://mlops.community) |
+| [Agentic Conversations (MLOps Community)](https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978) | Technical conversations on AI agents from the MLOps Community. | Not stated | Twice a week | [Site](https://podcasts.apple.com/us/podcast/agentic-conversations-formally-mlops-community/id1505372978) |
 | [Agents and Engineers](https://agentsandengineers.com) | Conversations about AI agents and how developers use them. | Not stated | Weekly | [Site](https://agentsandengineers.com) |
 | [AI Engineering Podcast](https://www.aiengineeringpodcast.com) | Tobias Macey on building and running scalable AI systems. | Not stated | Roughly monthly | [Site](https://www.aiengineeringpodcast.com) |
 | [AI Native Dev](https://tessl.io/podcast) | Guy Podjarny and Simon Maple on how software development changes with AI. | Not stated | Weekly | [Site](https://tessl.io/podcast) |
